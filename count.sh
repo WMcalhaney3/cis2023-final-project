@@ -1,3 +1,7 @@
-git add count.sh
-git commit -m "Add bash schript to count 1 to 50"
-git push
+#!/bin/bash
+
+for i in {1..50}
+do
+	echo "$i"
+done
+
